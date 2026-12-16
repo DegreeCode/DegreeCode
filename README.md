@@ -7,11 +7,11 @@
 | [better-termix](https://github.com/DegreeCode/better-termix) | UI and terminal input improvements for Termix. |
 | [BetterTossInvest](https://github.com/DegreeCode/BetterTossInvest) | Tampermonkey script for Toss Securities with bid/ask lines, chart controls, and second- and tick-based candles. |
 | [dsh-locale-ko](https://github.com/DegreeCode/dsh-locale-ko) | Korean language pack for DeepSeek Harness. |
-| [dsh-mobile-fix](https://github.com/DegreeCode/dsh-mobile-fix) | Mobile layout and touch improvements for DeepSeek Harness. |
 | [dsh-better-sidebar](https://github.com/DegreeCode/dsh-better-sidebar) | Fork of [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) with Korean translation fixes, host language integration, and release packages. |
 | [dsh-docs](https://github.com/DegreeCode/dsh-docs) | Korean documentation repository for DeepSeek Harness. |
 | [export-chatgpt](https://github.com/DegreeCode/export-chatgpt) | Fork of [brianjlacy/export-chatgpt](https://github.com/brianjlacy/export-chatgpt) with resumable conversation exports and optional Library/Dot exports. |
-| [web-tradex](https://github.com/DegreeCode/web-tradex) | Public Web Service for TradeX (Archived) |
+| [web-tradex](https://github.com/DegreeCode/web-tradex) | Public Web Service for TradeX **(Archived)** |
+| [dsh-mobile-fix](https://github.com/DegreeCode/dsh-mobile-fix) | Mobile layout and touch improvements for DeepSeek Harness. **(Archived)** |
 
 ## Contact
 
