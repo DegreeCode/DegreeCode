@@ -7,7 +7,6 @@
 | [android_local_manifests_TB-J706F](https://github.com/DegreeCode/android_local_manifests_TB-J706F) | RevantaROM local manifests for Lenovo Tab P11 Pro (TB-J706F) |
 | [android_kernel_lenovo_TB-J706F](https://github.com/DegreeCode/android_kernel_lenovo_TB-J706F) | Kernel source for Lenovo Tab P11 Pro (TB-J706F) |
 | [android_device_lenovo_TB-J706F](https://github.com/DegreeCode/android_device_lenovo_TB-J706F) | Device tree for Lenovo Tab P11 Pro (TB-J706F) |
-| [android_vendor_lenovo_TB-J706F](https://github.com/DegreeCode/android_vendor_lenovo_TB-J706F) | [WIP] Proprietary vendor blobs for Lenovo Tab P11 Pro (TB-J706F) |
 | [twrp_device_lenovo_TB-J706F](https://github.com/DegreeCode/twrp_device_lenovo_TB-J706F) | TWRP device tree for Lenovo Tab P11 Pro (TB-J706F) |
 | [better-termix](https://github.com/DegreeCode/better-termix) | UI and terminal input improvements for Termix. |
 | [BetterTossInvest](https://github.com/DegreeCode/BetterTossInvest) | Tampermonkey script for Toss Securities with bid/ask lines, chart controls, and second- and tick-based candles. |
